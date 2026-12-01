@@ -35,6 +35,14 @@ sangeeth:
   fun_fact: "I enjoy turning startup ideas into real products 🚀"
 ```
 
+
+## AI Engineering Projects
+
+- [Support Ticket Routing & Review](https://sangeeth-ai-engineering-labs.onrender.com/ticket-routing) — Classify support tickets and evaluate confidence thresholds.
+- [Document Q&A with Citations](https://sangeeth-ai-engineering-labs.onrender.com/document-qa) — Retrieve evidence from sample documents and compare search methods.
+
+[Live project index](https://sangeeth-ai-engineering-labs.onrender.com/) · [Source code and exercises](https://github.com/sangeeth07sv/portfolio/tree/main/ai-engineering)
+
 <br/>
 
 <h2 align="left">

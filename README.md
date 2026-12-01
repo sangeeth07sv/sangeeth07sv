@@ -38,8 +38,8 @@ sangeeth:
 
 ## AI Engineering Projects
 
-- [Support Ticket Routing & Review](https://sangeeth-ai-engineering-labs.onrender.com/ticket-routing) — Classify support tickets and evaluate confidence thresholds.
-- [Document Q&A with Citations](https://sangeeth-ai-engineering-labs.onrender.com/document-qa) — Retrieve evidence from sample documents and compare search methods.
+- [Support Ticket Routing & Review](https://sangeeth-ai-engineering-labs.onrender.com/ticket-routing) · [GitHub repository](https://github.com/sangeeth07sv/support-ticket-routing) — Classify support tickets and evaluate confidence thresholds.
+- [Document Q&A with Citations](https://sangeeth-ai-engineering-labs.onrender.com/document-qa) · [GitHub repository](https://github.com/sangeeth07sv/document-qa-citations) — Retrieve evidence from sample documents and compare search methods.
 
 [Live project index](https://sangeeth-ai-engineering-labs.onrender.com/) · [Source code and exercises](https://github.com/sangeeth07sv/portfolio/tree/main/ai-engineering)
 
